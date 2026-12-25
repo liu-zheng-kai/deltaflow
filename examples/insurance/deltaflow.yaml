@@ -1,0 +1,106 @@
+version: 1
+project: insurance_demo
+
+state:
+  storage: {type: local, path: .deltaflow/state}
+  retention: {min_snapshots: 20, protect_consumers: true, max_consumer_lag_snapshots: 1000}
+  compaction: {max_delta_segments: 16, max_delta_ratio: 0.1, target_file_rows: 262144, row_group_rows: 16384}
+
+engine:
+  duckdb: {memory_limit: 2GB, threads: 4}
+  temp_dir: .deltaflow/tmp
+
+tables:
+  policy:
+    primary_key: [policy_id]
+    schema:
+      policy_id: BIGINT
+      customer_id: BIGINT
+      product_id: BIGINT
+      parent_policy_id: BIGINT
+      policy_number: VARCHAR
+      status: VARCHAR
+      updated_at: TIMESTAMP
+    source: {type: parquet, path: data/source/policy/*.parquet}
+    change_tracking: {mode: timestamp, column: updated_at, lookback: 10m}
+    delete_detection: {mode: full_key_reconcile, every_n_batches: 1, max_delete_ratio: 0.2}
+
+  customer:
+    primary_key: [customer_id]
+    schema:
+      customer_id: BIGINT
+      full_name: VARCHAR
+      address_id: BIGINT
+      updated_at: TIMESTAMP
+    source: {type: parquet, path: data/source/customer/*.parquet}
+    change_tracking: {mode: timestamp, column: updated_at, lookback: 10m}
+    delete_detection: {mode: full_key_reconcile}
+
+  address:
+    primary_key: [address_id]
+    schema:
+      address_id: BIGINT
+      city: VARCHAR
+      postcode: VARCHAR
+      updated_at: TIMESTAMP
+    source: {type: parquet, path: data/source/address/*.parquet}
+    change_tracking: {mode: timestamp, column: updated_at, lookback: 10m}
+    delete_detection: {mode: full_key_reconcile}
+
+  product:
+    primary_key: [product_id]
+    schema:
+      product_id: BIGINT
+      product_name: VARCHAR
+      line_of_business: VARCHAR
+    source: {type: csv, path: data/source/product.csv}
+    change_tracking: {mode: full_snapshot}
+
+  coverage:
+    primary_key: [coverage_id]
+    cluster_by: [policy_id, coverage_id]
+    schema:
+      coverage_id: BIGINT
+      policy_id: BIGINT
+      coverage_type: VARCHAR
+      premium: DECIMAL(12,2)
+      updated_at: TIMESTAMP
+    source: {type: parquet, path: data/source/coverage/*.parquet}
+    change_tracking: {mode: timestamp, column: updated_at, lookback: 10m}
+    delete_detection: {mode: full_key_reconcile}
+
+  payment:
+    primary_key: [payment_id]
+    cluster_by: [policy_id, payment_id]
+    schema:
+      payment_id: BIGINT
+      policy_id: BIGINT
+      amount: DECIMAL(12,2)
+      status: VARCHAR
+      paid_at: TIMESTAMP
+      updated_at: TIMESTAMP
+    source: {type: parquet, path: data/source/payment/*.parquet}
+    change_tracking: {mode: timestamp, column: updated_at, lookback: 10m}
+    delete_detection: {mode: full_key_reconcile}
+
+relationships:
+  - {from: policy.customer_id, to: customer.customer_id, cardinality: many_to_one}
+  - {from: policy.product_id, to: product.product_id, cardinality: many_to_one}
+  - {from: policy.parent_policy_id, to: policy.policy_id, cardinality: many_to_one}
+  - {from: customer.address_id, to: address.address_id, cardinality: many_to_one}
+  - {from: coverage.policy_id, to: policy.policy_id, cardinality: many_to_one}
+  - {from: payment.policy_id, to: policy.policy_id, cardinality: many_to_one}
+
+pipelines:
+  policy_summary:
+    sql: pipelines/policy_summary.sql
+    result_key: [policy_id]
+    partition_by: [p.policy_id]
+    incremental: {fallback: full, max_affected_ratio: 0.2}
+    sinks:
+      - {type: parquet_changes, path: output/policy_summary/changes}
+
+  customer_portfolio:
+    sql: pipelines/customer_portfolio.sql
+    result_key: [customer_id]
+    incremental: {fallback: full}

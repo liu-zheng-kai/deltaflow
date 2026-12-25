@@ -1,0 +1,2485 @@
+{
+ "cases": [
+  {
+   "case": "s100000_r0.01_t6_uniform",
+   "factors": {
+    "scale": 100000,
+    "ratio": 0.01,
+    "tables": 6,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 100000,
+    "customer": 33333,
+    "coverage": 200000,
+    "address": 16666,
+    "product": 50,
+    "payment": 200000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 100000,
+     "updates": 910,
+     "deletes": 101,
+     "inserts": 100
+    },
+    "customer": {
+     "rows_before": 33333,
+     "updates": 310,
+     "deletes": 36,
+     "inserts": 33
+    },
+    "coverage": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    },
+    "address": {
+     "rows_before": 16666,
+     "updates": 139,
+     "deletes": 19,
+     "inserts": 17
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 1,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 101,
+     "inserts": 100,
+     "updates": 910,
+     "deletes": 101,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 36,
+     "inserts": 33,
+     "updates": 310,
+     "deletes": 36,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 19,
+     "inserts": 17,
+     "updates": 139,
+     "deletes": 19,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 1,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 7166865,
+   "state_bytes": {
+    "manifests": 24254,
+    "cdc": 7356451,
+    "results": 5366533,
+    "consumers": 3364,
+    "index": 16697705,
+    "data": 6737816,
+    "total": 36186123
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 24254,
+     "cdc": 7356451,
+     "results": 6073897,
+     "consumers": 8228,
+     "index": 16697705,
+     "data": 6737816,
+     "total": 36898351
+    },
+    "refresh_full": {
+     "manifests": 24254,
+     "cdc": 7356451,
+     "results": 8502705,
+     "consumers": 6904,
+     "index": 16697705,
+     "data": 6737816,
+     "total": 39325835
+    }
+   },
+   "storage_overhead_ratio": 5.049,
+   "affected_keys": 9824,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 101,
+    "inserts": 100,
+    "updates": 910,
+    "deletes": 101,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 99,
+    "updates": 9410,
+    "deletes": 205,
+    "no_change": 109,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-1dd6e40c99a7486db87307e9f25b77b3.parquet",
+    "bytes": 438780
+   },
+   "correct": true,
+   "digests": [
+    [
+     99894,
+     "918569077212187822472783",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s10000_r0.01_t6_uniform",
+   "factors": {
+    "scale": 10000,
+    "ratio": 0.01,
+    "tables": 6,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 10000,
+    "customer": 3333,
+    "coverage": 20000,
+    "address": 1666,
+    "product": 50,
+    "payment": 20000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 10000,
+     "updates": 84,
+     "deletes": 12,
+     "inserts": 10
+    },
+    "customer": {
+     "rows_before": 3333,
+     "updates": 26,
+     "deletes": 5,
+     "inserts": 3
+    },
+    "coverage": {
+     "rows_before": 20000,
+     "updates": 174,
+     "deletes": 23,
+     "inserts": 20
+    },
+    "address": {
+     "rows_before": 1666,
+     "updates": 14,
+     "deletes": 3,
+     "inserts": 2
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 1,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 20000,
+     "updates": 174,
+     "deletes": 23,
+     "inserts": 20
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 12,
+     "inserts": 10,
+     "updates": 84,
+     "deletes": 12,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 5,
+     "inserts": 3,
+     "updates": 26,
+     "deletes": 5,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 23,
+     "inserts": 20,
+     "updates": 174,
+     "deletes": 23,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 3,
+     "inserts": 2,
+     "updates": 14,
+     "deletes": 3,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 1,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 23,
+     "inserts": 20,
+     "updates": 174,
+     "deletes": 23,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 693161,
+   "state_bytes": {
+    "manifests": 24124,
+    "cdc": 714869,
+    "results": 516287,
+    "consumers": 3351,
+    "index": 1617526,
+    "data": 654651,
+    "total": 3530808
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 24124,
+     "cdc": 714869,
+     "results": 590161,
+     "consumers": 8175,
+     "index": 1617526,
+     "data": 654651,
+     "total": 3609506
+    },
+    "refresh_full": {
+     "manifests": 24124,
+     "cdc": 714869,
+     "results": 818749,
+     "consumers": 6873,
+     "index": 1617526,
+     "data": 654651,
+     "total": 3836792
+    }
+   },
+   "storage_overhead_ratio": 5.094,
+   "affected_keys": 952,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 12,
+    "inserts": 10,
+    "updates": 84,
+    "deletes": 12,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 10,
+    "updates": 904,
+    "deletes": 24,
+    "no_change": 14,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-13eb38768cba4306bb13c31d058e1d13.parquet",
+    "bytes": 44737
+   },
+   "correct": true,
+   "digests": [
+    [
+     9986,
+     "91818997173236281923677",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s1000000_r0.01_t6_uniform",
+   "factors": {
+    "scale": 1000000,
+    "ratio": 0.01,
+    "tables": 6,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 1000000,
+    "customer": 333333,
+    "coverage": 2000000,
+    "address": 166666,
+    "product": 50,
+    "payment": 2000000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 1000000,
+     "updates": 8959,
+     "deletes": 988,
+     "inserts": 1000
+    },
+    "customer": {
+     "rows_before": 333333,
+     "updates": 2951,
+     "deletes": 335,
+     "inserts": 333
+    },
+    "coverage": {
+     "rows_before": 2000000,
+     "updates": 17818,
+     "deletes": 1963,
+     "inserts": 2000
+    },
+    "address": {
+     "rows_before": 166666,
+     "updates": 1479,
+     "deletes": 165,
+     "inserts": 167
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 1,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 2000000,
+     "updates": 17818,
+     "deletes": 1963,
+     "inserts": 2000
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 988,
+     "inserts": 1000,
+     "updates": 8959,
+     "deletes": 988,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 335,
+     "inserts": 333,
+     "updates": 2951,
+     "deletes": 335,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 1963,
+     "inserts": 2000,
+     "updates": 17818,
+     "deletes": 1963,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 165,
+     "inserts": 167,
+     "updates": 1479,
+     "deletes": 165,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 1,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 1963,
+     "inserts": 2000,
+     "updates": 17818,
+     "deletes": 1963,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 74691506,
+   "state_bytes": {
+    "manifests": 24390,
+    "cdc": 76256859,
+    "results": 55389956,
+    "consumers": 3379,
+    "index": 173713938,
+    "data": 69288463,
+    "total": 374676985
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 24390,
+     "cdc": 76256859,
+     "results": 62645276,
+     "consumers": 8297,
+     "index": 173713938,
+     "data": 69288463,
+     "total": 381937223
+    },
+    "refresh_full": {
+     "manifests": 24390,
+     "cdc": 76256859,
+     "results": 87745300,
+     "consumers": 6939,
+     "index": 173713938,
+     "data": 69288463,
+     "total": 407035889
+    }
+   },
+   "storage_overhead_ratio": 5.016,
+   "affected_keys": 97133,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 988,
+    "inserts": 1000,
+    "updates": 8959,
+    "deletes": 988,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 999,
+    "updates": 93078,
+    "deletes": 1944,
+    "no_change": 1111,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-2720c796710e4026a46cdb5112cfbdce.parquet",
+    "bytes": 4484663
+   },
+   "correct": true,
+   "digests": [
+    [
+     999055,
+     "9213905842562467892159315",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s100000_r0.001_t6_uniform",
+   "factors": {
+    "scale": 100000,
+    "ratio": 0.001,
+    "tables": 6,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 100000,
+    "customer": 33333,
+    "coverage": 200000,
+    "address": 16666,
+    "product": 50,
+    "payment": 200000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 100000,
+     "updates": 116,
+     "deletes": 9,
+     "inserts": 10
+    },
+    "customer": {
+     "rows_before": 33333,
+     "updates": 44,
+     "deletes": 5,
+     "inserts": 3
+    },
+    "coverage": {
+     "rows_before": 200000,
+     "updates": 194,
+     "deletes": 19,
+     "inserts": 20
+    },
+    "address": {
+     "rows_before": 16666,
+     "updates": 21,
+     "deletes": 3,
+     "inserts": 2
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 0,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 200000,
+     "updates": 194,
+     "deletes": 19,
+     "inserts": 20
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 9,
+     "inserts": 10,
+     "updates": 116,
+     "deletes": 9,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 5,
+     "inserts": 3,
+     "updates": 44,
+     "deletes": 5,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 19,
+     "inserts": 20,
+     "updates": 194,
+     "deletes": 19,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 3,
+     "inserts": 2,
+     "updates": 21,
+     "deletes": 3,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 00:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 0,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 19,
+     "inserts": 20,
+     "updates": 194,
+     "deletes": 19,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 7151511,
+   "state_bytes": {
+    "manifests": 23667,
+    "cdc": 7242303,
+    "results": 5366533,
+    "consumers": 3365,
+    "index": 16514873,
+    "data": 6663555,
+    "total": 35814296
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 23667,
+     "cdc": 7242303,
+     "results": 5443181,
+     "consumers": 8032,
+     "index": 16514873,
+     "data": 6663555,
+     "total": 35895611
+    },
+    "refresh_full": {
+     "manifests": 23667,
+     "cdc": 7242303,
+     "results": 8096731,
+     "consumers": 6903,
+     "index": 16514873,
+     "data": 6663555,
+     "total": 38548032
+    }
+   },
+   "storage_overhead_ratio": 5.008,
+   "affected_keys": 951,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 9,
+    "inserts": 10,
+    "updates": 116,
+    "deletes": 9,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 10,
+    "updates": 905,
+    "deletes": 26,
+    "no_change": 10,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-41fda0e5b16147c8b05916e69dbd1297.parquet",
+    "bytes": 46269
+   },
+   "correct": true,
+   "digests": [
+    [
+     99984,
+     "920002975143486697435133",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s100000_r0.1_t6_uniform",
+   "factors": {
+    "scale": 100000,
+    "ratio": 0.1,
+    "tables": 6,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 100000,
+    "customer": 33333,
+    "coverage": 200000,
+    "address": 16666,
+    "product": 50,
+    "payment": 200000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 100000,
+     "updates": 9101,
+     "deletes": 1021,
+     "inserts": 1000
+    },
+    "customer": {
+     "rows_before": 33333,
+     "updates": 3011,
+     "deletes": 331,
+     "inserts": 333
+    },
+    "coverage": {
+     "rows_before": 200000,
+     "updates": 18026,
+     "deletes": 1987,
+     "inserts": 2000
+    },
+    "address": {
+     "rows_before": 16666,
+     "updates": 1507,
+     "deletes": 164,
+     "inserts": 167
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 3,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 200000,
+     "updates": 18026,
+     "deletes": 1987,
+     "inserts": 2000
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 1021,
+     "inserts": 1000,
+     "updates": 9101,
+     "deletes": 1021,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 331,
+     "inserts": 333,
+     "updates": 3011,
+     "deletes": 331,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 1987,
+     "inserts": 2000,
+     "updates": 18026,
+     "deletes": 1987,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 164,
+     "inserts": 167,
+     "updates": 1507,
+     "deletes": 164,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 3,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 1987,
+     "inserts": 2000,
+     "updates": 18026,
+     "deletes": 1987,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 7228266,
+   "state_bytes": {
+    "manifests": 24307,
+    "cdc": 8500849,
+    "results": 5366533,
+    "consumers": 3365,
+    "index": 18555989,
+    "data": 7466324,
+    "total": 39917367
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 24307,
+     "cdc": 8500849,
+     "results": 9801880,
+     "consumers": 8237,
+     "index": 18555989,
+     "data": 7466324,
+     "total": 44357586
+    },
+    "refresh_full": {
+     "manifests": 24307,
+     "cdc": 8500849,
+     "results": 10855663,
+     "consumers": 6911,
+     "index": 18555989,
+     "data": 7466324,
+     "total": 45410043
+    }
+   },
+   "storage_overhead_ratio": 5.522,
+   "affected_keys": 60321,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 1021,
+    "inserts": 1000,
+    "updates": 9101,
+    "deletes": 1021,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 992,
+    "updates": 56847,
+    "deletes": 2006,
+    "no_change": 468,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-75655b5442af4f7ba5e5c5f873b34220.parquet",
+    "bytes": 2760046
+   },
+   "correct": true,
+   "digests": [
+    [
+     98986,
+     "913366708516839265764962",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s100000_r0.01_t3_uniform",
+   "factors": {
+    "scale": 100000,
+    "ratio": 0.01,
+    "tables": 3,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 100000,
+    "customer": 33333,
+    "coverage": 200000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 100000,
+     "updates": 910,
+     "deletes": 101,
+     "inserts": 100
+    },
+    "customer": {
+     "rows_before": 33333,
+     "updates": 310,
+     "deletes": 36,
+     "inserts": 33
+    },
+    "coverage": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 101,
+     "inserts": 100,
+     "updates": 910,
+     "deletes": 101,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 36,
+     "inserts": 33,
+     "updates": 310,
+     "deletes": 36,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 4263676,
+   "state_bytes": {
+    "manifests": 11179,
+    "cdc": 4384493,
+    "results": 3944760,
+    "consumers": 2491,
+    "index": 7710963,
+    "data": 4070169,
+    "total": 20124055
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 11179,
+     "cdc": 4384493,
+     "results": 4199302,
+     "consumers": 5829,
+     "index": 7710963,
+     "data": 4070169,
+     "total": 20381935
+    },
+    "refresh_full": {
+     "manifests": 11179,
+     "cdc": 4384493,
+     "results": 6073229,
+     "consumers": 5157,
+     "index": 7710963,
+     "data": 4070169,
+     "total": 22255190
+    }
+   },
+   "storage_overhead_ratio": 4.72,
+   "affected_keys": 4756,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 101,
+    "inserts": 100,
+    "updates": 910,
+    "deletes": 101,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 99,
+    "updates": 4451,
+    "deletes": 205,
+    "no_change": 0,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-099c17e6301247ec88e62ab261ff5a1a.parquet",
+    "bytes": 156994
+   },
+   "correct": true,
+   "digests": [
+    [
+     99894,
+     "921540641562629248465463",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s100000_r0.01_t12_uniform",
+   "factors": {
+    "scale": 100000,
+    "ratio": 0.01,
+    "tables": 12,
+    "skew": "uniform"
+   },
+   "base_rows": {
+    "policy": 100000,
+    "customer": 33333,
+    "coverage": 200000,
+    "address": 16666,
+    "product": 50,
+    "payment": 200000,
+    "dim_1": 1000,
+    "dim_2": 1000,
+    "dim_3": 1000,
+    "dim_4": 1000,
+    "dim_5": 1000,
+    "dim_6": 1000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 100000,
+     "updates": 910,
+     "deletes": 101,
+     "inserts": 100
+    },
+    "customer": {
+     "rows_before": 33333,
+     "updates": 310,
+     "deletes": 36,
+     "inserts": 33
+    },
+    "coverage": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    },
+    "address": {
+     "rows_before": 16666,
+     "updates": 139,
+     "deletes": 19,
+     "inserts": 17
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 1,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    },
+    "dim_1": {
+     "rows_before": 1000,
+     "updates": 9,
+     "deletes": 2,
+     "inserts": 1
+    },
+    "dim_2": {
+     "rows_before": 1000,
+     "updates": 9,
+     "deletes": 2,
+     "inserts": 1
+    },
+    "dim_3": {
+     "rows_before": 1000,
+     "updates": 9,
+     "deletes": 2,
+     "inserts": 1
+    },
+    "dim_4": {
+     "rows_before": 1000,
+     "updates": 9,
+     "deletes": 2,
+     "inserts": 1
+    },
+    "dim_5": {
+     "rows_before": 1000,
+     "updates": 9,
+     "deletes": 2,
+     "inserts": 1
+    },
+    "dim_6": {
+     "rows_before": 1000,
+     "updates": 9,
+     "deletes": 2,
+     "inserts": 1
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 101,
+     "inserts": 100,
+     "updates": 910,
+     "deletes": 101,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 36,
+     "inserts": 33,
+     "updates": 310,
+     "deletes": 36,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 19,
+     "inserts": 17,
+     "updates": 139,
+     "deletes": 19,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 1,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "dim_1": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 2,
+     "inserts": 1,
+     "updates": 9,
+     "deletes": 2,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "dim_2": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 2,
+     "inserts": 1,
+     "updates": 9,
+     "deletes": 2,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "dim_3": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 2,
+     "inserts": 1,
+     "updates": 9,
+     "deletes": 2,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "dim_4": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 2,
+     "inserts": 1,
+     "updates": 9,
+     "deletes": 2,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "dim_5": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 2,
+     "inserts": 1,
+     "updates": 9,
+     "deletes": 2,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "dim_6": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 2,
+     "inserts": 1,
+     "updates": 9,
+     "deletes": 2,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 8016128,
+   "state_bytes": {
+    "manifests": 49214,
+    "cdc": 8458740,
+    "results": 7426802,
+    "consumers": 4751,
+    "index": 35321247,
+    "data": 7825913,
+    "total": 59086667
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 49214,
+     "cdc": 8458740,
+     "results": 9015065,
+     "consumers": 12281,
+     "index": 35321247,
+     "data": 7825913,
+     "total": 60682460
+    },
+    "refresh_full": {
+     "manifests": 49214,
+     "cdc": 8458740,
+     "results": 12163282,
+     "consumers": 9692,
+     "index": 35321247,
+     "data": 7825913,
+     "total": 63828088
+    }
+   },
+   "storage_overhead_ratio": 7.371,
+   "affected_keys": 15572,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 101,
+    "inserts": 100,
+    "updates": 910,
+    "deletes": 101,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 99,
+    "updates": 15168,
+    "deletes": 205,
+    "no_change": 99,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-87fbcb8685bd4689a62b1b2019d6accf.parquet",
+    "bytes": 1004344
+   },
+   "correct": true,
+   "digests": [
+    [
+     99894,
+     "918629250205479422182948",
+     2
+    ]
+   ],
+   "problems": []
+  },
+  {
+   "case": "s100000_r0.01_t6_skewed",
+   "factors": {
+    "scale": 100000,
+    "ratio": 0.01,
+    "tables": 6,
+    "skew": "skewed"
+   },
+   "base_rows": {
+    "policy": 100000,
+    "customer": 33333,
+    "coverage": 200000,
+    "address": 16666,
+    "product": 50,
+    "payment": 200000
+   },
+   "input_changes": {
+    "policy": {
+     "rows_before": 100000,
+     "updates": 910,
+     "deletes": 101,
+     "inserts": 100
+    },
+    "customer": {
+     "rows_before": 33333,
+     "updates": 310,
+     "deletes": 36,
+     "inserts": 33
+    },
+    "coverage": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    },
+    "address": {
+     "rows_before": 16666,
+     "updates": 139,
+     "deletes": 19,
+     "inserts": 17
+    },
+    "product": {
+     "rows_before": 50,
+     "updates": 1,
+     "deletes": 0,
+     "inserts": 0
+    },
+    "payment": {
+     "rows_before": 200000,
+     "updates": 1763,
+     "deletes": 191,
+     "inserts": 200
+    }
+   },
+   "ingest_increment_tables": {
+    "policy": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 101,
+     "inserts": 100,
+     "updates": 910,
+     "deletes": 101,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "customer": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 36,
+     "inserts": 33,
+     "updates": 310,
+     "deletes": 36,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "coverage": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "address": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 19,
+     "inserts": 17,
+     "updates": 139,
+     "deletes": 19,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "product": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 0,
+     "inserts": 0,
+     "updates": 1,
+     "deletes": 0,
+     "tombstones_only": 0,
+     "reconciled": true
+    },
+    "payment": {
+     "mode": "timestamp",
+     "window": {
+      "lower_from_watermark": "2026-01-01 00:00:00",
+      "lookback_s": 600,
+      "upper": "2026-01-01 01:00:00"
+     },
+     "stale": 0,
+     "missing_keys": 0,
+     "reconcile_deletes": 191,
+     "inserts": 200,
+     "updates": 1763,
+     "deletes": 191,
+     "tombstones_only": 0,
+     "reconciled": true
+    }
+   },
+   "source_bytes": 6996296,
+   "state_bytes": {
+    "manifests": 24254,
+    "cdc": 7183206,
+    "results": 4913087,
+    "consumers": 3364,
+    "index": 16216969,
+    "data": 6492615,
+    "total": 34833495
+   },
+   "state_bytes_after_refresh": {
+    "refresh_incremental": {
+     "manifests": 24254,
+     "cdc": 7183206,
+     "results": 5512422,
+     "consumers": 8228,
+     "index": 16216969,
+     "data": 6492615,
+     "total": 35437694
+    },
+    "refresh_full": {
+     "manifests": 24254,
+     "cdc": 7183206,
+     "results": 7752606,
+     "consumers": 6905,
+     "index": 16216969,
+     "data": 6492615,
+     "total": 37676555
+    }
+   },
+   "storage_overhead_ratio": 4.979,
+   "affected_keys": 8558,
+   "anchor_rows_after": {
+    "mode": "timestamp",
+    "window": {
+     "lower_from_watermark": "2026-01-01 00:00:00",
+     "lookback_s": 600,
+     "upper": "2026-01-01 01:00:00"
+    },
+    "stale": 0,
+    "missing_keys": 0,
+    "reconcile_deletes": 101,
+    "inserts": 100,
+    "updates": 910,
+    "deletes": 101,
+    "tombstones_only": 0,
+    "reconciled": true
+   },
+   "result_changes": {
+    "inserts": 100,
+    "updates": 8163,
+    "deletes": 208,
+    "no_change": 87,
+    "reset": false,
+    "path": "results/summary/changes-0000000002-dd2c6b3ca3d24aa98e21e5adfbe49386.parquet",
+    "bytes": 369134
+   },
+   "correct": true,
+   "digests": [
+    [
+     99892,
+     "922222247013264579143006",
+     2
+    ]
+   ],
+   "problems": []
+  }
+ ],
+ "timings": {
+  "s100000_r0.01_t6_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.49763695802539587,
+     "min": 0.49763695802539587,
+     "max": 0.49763695802539587
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 234504192,
+     "min": 234504192,
+     "max": 234504192
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 189424,
+     "min": 189424,
+     "max": 189424
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.3633647500537336,
+     "min": 0.3633647500537336,
+     "max": 0.3633647500537336
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 243220480,
+     "min": 243220480,
+     "max": 243220480
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.2908980417996645,
+     "min": 0.28571879188530147,
+     "max": 0.2968419170938432
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 282116096,
+     "min": 278544384,
+     "max": 283000832
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 263763
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.17610962502658367,
+     "min": 0.1678595000412315,
+     "max": 0.1769181250128895
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 242499584,
+     "min": 241909760,
+     "max": 246890496
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 801894
+    }
+   }
+  },
+  "s10000_r0.01_t6_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.16615112498402596,
+     "min": 0.16615112498402596,
+     "max": 0.16615112498402596
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 129531904,
+     "min": 129531904,
+     "max": 129531904
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.15637424984015524,
+     "min": 0.15637424984015524,
+     "max": 0.15637424984015524
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 141459456,
+     "min": 141459456,
+     "max": 141459456
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.1555342918727547,
+     "min": 0.15473449998535216,
+     "max": 0.15996904182247818
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 173457408,
+     "min": 171884544,
+     "max": 175276032
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.0669193749781698,
+     "min": 0.06600233307108283,
+     "max": 0.07071183295920491
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 142163968,
+     "min": 141901824,
+     "max": 142688256
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  "s1000000_r0.01_t6_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 2.3402019580826163,
+     "min": 2.3402019580826163,
+     "max": 2.3402019580826163
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 1174159360,
+     "min": 1174159360,
+     "max": 1174159360
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 16776795,
+     "min": 16776795,
+     "max": 16776795
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 1.3595025839749724,
+     "min": 1.3595025839749724,
+     "max": 1.3595025839749724
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 1047543808,
+     "min": 1047543808,
+     "max": 1047543808
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.9852255419827998,
+     "min": 0.9830574169754982,
+     "max": 1.0033965420443565
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 1060454400,
+     "min": 1046740992,
+     "max": 1085603840
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 1045929
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.670801708009094,
+     "min": 0.6604568329639733,
+     "max": 0.6735622079577297
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 1182957568,
+     "min": 1182007296,
+     "max": 1195884544
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 9794200,
+     "min": 5524565,
+     "max": 21445914
+    }
+   }
+  },
+  "s100000_r0.001_t6_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.4849579168949276,
+     "min": 0.4849579168949276,
+     "max": 0.4849579168949276
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 240271360,
+     "min": 240271360,
+     "max": 240271360
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 27,
+     "min": 27,
+     "max": 27
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.3500057081691921,
+     "min": 0.3500057081691921,
+     "max": 0.3500057081691921
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 243974144,
+     "min": 243974144,
+     "max": 243974144
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.22775912517681718,
+     "min": 0.22688050009310246,
+     "max": 0.2278568339534104
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 247365632,
+     "min": 230850560,
+     "max": 250806272
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.16555529204197228,
+     "min": 0.16353545896708965,
+     "max": 0.17206287500448525
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 244252672,
+     "min": 242270208,
+     "max": 244613120
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 2683929
+    }
+   }
+  },
+  "s100000_r0.1_t6_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.4918097499758005,
+     "min": 0.4918097499758005,
+     "max": 0.4918097499758005
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 237289472,
+     "min": 237289472,
+     "max": 237289472
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 27,
+     "min": 27,
+     "max": 27
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.43387649999931455,
+     "min": 0.43387649999931455,
+     "max": 0.43387649999931455
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 261095424,
+     "min": 261095424,
+     "max": 261095424
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.4702599160373211,
+     "min": 0.46650083316490054,
+     "max": 0.470270459074527
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 416301056,
+     "min": 412221440,
+     "max": 418349056
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.21166637516580522,
+     "min": 0.20078420802019536,
+     "max": 0.2128548331093043
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 263520256,
+     "min": 262275072,
+     "max": 266698752
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 2760046
+    }
+   }
+  },
+  "s100000_r0.01_t3_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.26950787496753037,
+     "min": 0.26950787496753037,
+     "max": 0.26950787496753037
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 217137152,
+     "min": 217137152,
+     "max": 217137152
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 293585,
+     "min": 293585,
+     "max": 293585
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.21201124996878207,
+     "min": 0.21201124996878207,
+     "max": 0.21201124996878207
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 222625792,
+     "min": 222625792,
+     "max": 222625792
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.14539416693150997,
+     "min": 0.1445970421191305,
+     "max": 0.1467130840755999
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 221724672,
+     "min": 218988544,
+     "max": 226885632
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.1069265000987798,
+     "min": 0.10684604221023619,
+     "max": 0.10932341613806784
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 197001216,
+     "min": 194215936,
+     "max": 198836224
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  "s100000_r0.01_t12_uniform": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.7049058340489864,
+     "min": 0.7049058340489864,
+     "max": 0.7049058340489864
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 261816320,
+     "min": 261816320,
+     "max": 261816320
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 1035190,
+     "min": 1035190,
+     "max": 1035190
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.5234899581409991,
+     "min": 0.5234899581409991,
+     "max": 0.5234899581409991
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 272613376,
+     "min": 272613376,
+     "max": 272613376
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 6640,
+     "min": 6640,
+     "max": 6640
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.4825242501683533,
+     "min": 0.47818341688252985,
+     "max": 0.49048774992115796
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 379174912,
+     "min": 371113984,
+     "max": 382828544
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.2563513331115246,
+     "min": 0.25491212494671345,
+     "max": 0.2656435000244528
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 323534848,
+     "min": 320110592,
+     "max": 323747840
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  "s100000_r0.01_t6_skewed": {
+   "ingest_base": {
+    "seconds": {
+     "n": 1,
+     "median": 0.47252662503160536,
+     "min": 0.47252662503160536,
+     "max": 0.47252662503160536
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 237010944,
+     "min": 237010944,
+     "max": 237010944
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "ingest_increment": {
+    "seconds": {
+     "n": 1,
+     "median": 0.3771448340266943,
+     "min": 0.3771448340266943,
+     "max": 0.3771448340266943
+    },
+    "peak_rss_bytes": {
+     "n": 1,
+     "median": 247775232,
+     "min": 247775232,
+     "max": 247775232
+    },
+    "temp_peak_bytes": {
+     "n": 1,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_incremental": {
+    "seconds": {
+     "n": 3,
+     "median": 0.283721957821399,
+     "min": 0.280927374958992,
+     "max": 0.28480816702358425
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 288800768,
+     "min": 284360704,
+     "max": 297533440
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   },
+   "refresh_full": {
+    "seconds": {
+     "n": 3,
+     "median": 0.1765593329910189,
+     "min": 0.17522724997252226,
+     "max": 0.17873899987898767
+    },
+    "peak_rss_bytes": {
+     "n": 3,
+     "median": 241303552,
+     "min": 237502464,
+     "max": 242860032
+    },
+    "temp_peak_bytes": {
+     "n": 3,
+     "median": 0,
+     "min": 0,
+     "max": 0
+    }
+   }
+  }
+ },
+ "wall_seconds": 49.14051083405502,
+ "all_correct": true
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deltaflow"
+version = "0.1.0"
+description = "Config-driven incremental computation framework on DuckDB (local, cloud agnostic)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  # pinned to the versions verified in Phase 2 acceptance
+  "duckdb==2.0.1",
+  "pyarrow==27.0.0",
+  "sqlglot==30.41.0",
+  "pyyaml==6.0.5",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+deltaflow = "deltaflow.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deltaflow"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"examples/insurance" = "deltaflow/templates/insurance"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
