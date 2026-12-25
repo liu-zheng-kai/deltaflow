@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+pytest-of-*/
+.venv/
+.python/
+.cache/
+.coverage
+.DS_Store
+
+# Local project data and benchmark artifacts
+.deltaflow/
+*.parquet
+benchmarks/runs/*/cases/
+benchmarks/runs/default/
+demo/
+demo_sdk/
+dist/*
+!dist/deltaflow-0.1.0-py3-none-any.whl
